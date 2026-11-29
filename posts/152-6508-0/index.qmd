@@ -1,0 +1,20 @@
+---
+title: "《LIZ LISA × Puella Magi Madoka Magica》Soul Gem Embroidered Blouse & Rose-Print Skirt Set"
+date: last-modified
+description: "《LIZ LISA×魔法少女まどか☆マギカ》ソウルジェム刺繍ブラウス・ローズ柄スカートSET"
+categories: [Dress, Fall 2015]
+---
+
+![](152-6508-0-m-01-pl.jpg){width=48%} ![](152-6508-0-m-02-pl.jpg){width=48%}
+![](152-6508-0-s-01-pl.jpg){width=48%} ![](152-6508-0-s-02-pl.jpg){width=48%}
+
+```{r}
+#| echo: false
+#| warning: false
+library(DT)
+library(tidyverse)
+item_df <- read.csv(file.path(paste0("info_", "152-6508-0", ".csv")))
+DT::datatable(item_df, options = list(pageLength = 15))
+```
+
+

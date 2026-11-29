@@ -1,0 +1,19 @@
+---
+title: "Check Pattern Skirt-Pants"
+date: last-modified
+description: "チェック柄スカパン"
+categories: [Bottoms, Winter 2015]
+---
+
+![](150-5001-0-m-01-pl.jpg){width=100%}
+
+```{r}
+#| echo: false
+#| warning: false
+library(DT)
+library(tidyverse)
+item_df <- read.csv(file.path(paste0("info_", "150-5001-0", ".csv")))
+DT::datatable(item_df, options = list(pageLength = 15))
+```
+
+
