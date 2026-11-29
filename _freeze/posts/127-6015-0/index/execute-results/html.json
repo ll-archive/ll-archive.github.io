@@ -1,0 +1,19 @@
+{
+  "hash": "706059e0968ae28fbf83f3d5a32b0f81",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Check Tweed Set-Up\"\ndate: last-modified\ndescription: \"チェックツイードセットアップ\"\ncategories: [Dress, Winter 2023]\n---\n\n![](127-6015-0-m-01-pl.jpg){width=48%} ![](127-6015-0-s-01-pl.jpg){width=48%}\n![](127-6015-0-s-02-pl.jpg){width=48%} ![](127-6015-0-s-03-pl.jpg){width=48%}\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"datatables html-widget html-fill-item\" id=\"htmlwidget-33b8d715c51b8a8284be\" style=\"width:100%;height:auto;\"></div>\n<script type=\"application/json\" data-for=\"htmlwidget-33b8d715c51b8a8284be\">{\"x\":{\"filter\":\"none\",\"vertical\":false,\"data\":[[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\"],[\"id\",\"en_name\",\"jp_name\",\"category\",\"season\",\"price\",\"jp_desc\",\"jp_material\",\"jp_size\",\"jp_color\",\"jp_size_label\"],[\"127-6015-0\",\"Check Tweed Set-Up\",\"チェックツイードセットアップ\",\"Dress\",\"Winter 2023\",\"12800\",\"ショートボレロをレイヤードしたようなデザインが可愛いセットアップです。チェック柄のツイード素材と大きめの金ボタンでクラシカルガーリーな印象に♡ビスチェ風のデザインで細見え効果も◎ウエストにはキラキラのハートバックル付きの細ベルトが付いています。胸元のリボンはブローチなのでお取り外しが可能です。\",\"表地 ポリエステル 100% 裏地 ポリエステル 95％ / ポリウレタン 5％ 別布 ポリエステル 100%\",\"(TOPS)身丈71.5cm / 身幅94cm / 肩幅33cm / ウエスト67cm（最大）83cm / 袖丈62.5cm / 袖口11.5cm / 裾幅92cm (ボトムス)着丈40cm / ウエスト60.5cm（最大）99.5cm / ワタリ35cm / ベルト幅7.5cm / 裾幅35cm\",\"ブラック(104)/ピンク(110)/ベージュ(120)\",\"Free\"]],\"container\":\"<table class=\\\"display\\\">\\n  <thead>\\n    <tr>\\n      <th> <\\/th>\\n      <th>detail<\\/th>\\n      <th>value<\\/th>\\n    <\\/tr>\\n  <\\/thead>\\n<\\/table>\",\"options\":{\"pageLength\":15,\"columnDefs\":[{\"orderable\":false,\"targets\":0},{\"name\":\" \",\"targets\":0},{\"name\":\"detail\",\"targets\":1},{\"name\":\"value\",\"targets\":2}],\"order\":[],\"autoWidth\":false,\"orderClasses\":false,\"lengthMenu\":[10,15,25,50,100]}},\"evals\":[],\"jsHooks\":[]}</script>\n```\n\n:::\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"../../site_libs/htmltools-fill-0.5.9/fill.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js\"></script>\n<link href=\"../../site_libs/datatables-css-0.0.0/datatables-crosstalk.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/datatables-binding-0.34.0/datatables.js\"></script>\n<script src=\"../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js\"></script>\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css\" rel=\"stylesheet\" />\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js\"></script>\n<link href=\"../../site_libs/crosstalk-1.2.2/css/crosstalk.min.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/crosstalk-1.2.2/js/crosstalk.min.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

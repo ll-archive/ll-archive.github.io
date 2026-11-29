@@ -1,0 +1,19 @@
+{
+  "hash": "7b6fb1a9491bde7b4fc0e1c2fbf9f0ee",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Teddy Bear Book Pattern One-Piece\"\ndate: last-modified\ndescription: \"テディベアブック柄ワンピース\"\ncategories: [Dress, Fall 2016]\n---\n\n![](162-6055-0-m-00-pl.jpg){width=48%} ![](162-6055-0-s-01-pl.jpg){width=48%}\n![](162-6055-0-s-02-pl.jpg){width=48%} ![](162-6055-0-s-03-pl.jpg){width=48%}\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"datatables html-widget html-fill-item\" id=\"htmlwidget-412a02931e9066d99cf4\" style=\"width:100%;height:auto;\"></div>\n<script type=\"application/json\" data-for=\"htmlwidget-412a02931e9066d99cf4\">{\"x\":{\"filter\":\"none\",\"vertical\":false,\"data\":[[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\"],[\"id\",\"en_name\",\"jp_name\",\"category\",\"season\",\"price\",\"jp_desc\",\"jp_material\",\"jp_size\",\"jp_color\",\"jp_size_label\"],[\"162-6055-0\",\"Teddy Bear Book Pattern One-Piece\",\"テディベアブック柄ワンピース\",\"Dress\",\"Fall 2016\",\"10800\",\"オリジナル柄の中でも一押しな、テディベアブック柄のワンピースが新着☆☆赤のベレー帽や緑のニットをかぶった、クリスマスっぽいテディベアがキュートだよ♪衿やポンポンの見た目にもふんわりなファー使いも◎。後ろ姿もガーリーに抜かりナシな、ストリングデザインもかわいいね☆\",\"表地：ポリエステル100％ ファー部分：アクリル50％ ポリエステル50％ 裏地：ポリエステル100％\",\"Free：着丈80/B82.5/袖丈59/肩幅34.5/裾幅64\",\"ホワイト(101)レッド(112)ネイビー(154)\",\"Free\"]],\"container\":\"<table class=\\\"display\\\">\\n  <thead>\\n    <tr>\\n      <th> <\\/th>\\n      <th>detail<\\/th>\\n      <th>value<\\/th>\\n    <\\/tr>\\n  <\\/thead>\\n<\\/table>\",\"options\":{\"pageLength\":15,\"columnDefs\":[{\"orderable\":false,\"targets\":0},{\"name\":\" \",\"targets\":0},{\"name\":\"detail\",\"targets\":1},{\"name\":\"value\",\"targets\":2}],\"order\":[],\"autoWidth\":false,\"orderClasses\":false,\"lengthMenu\":[10,15,25,50,100]}},\"evals\":[],\"jsHooks\":[]}</script>\n```\n\n:::\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"../../site_libs/htmltools-fill-0.5.9/fill.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js\"></script>\n<link href=\"../../site_libs/datatables-css-0.0.0/datatables-crosstalk.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/datatables-binding-0.34.0/datatables.js\"></script>\n<script src=\"../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js\"></script>\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css\" rel=\"stylesheet\" />\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js\"></script>\n<link href=\"../../site_libs/crosstalk-1.2.2/css/crosstalk.min.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/crosstalk-1.2.2/js/crosstalk.min.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
