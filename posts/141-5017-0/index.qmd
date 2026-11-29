@@ -1,0 +1,20 @@
+---
+title: "Angel Pattern Skirt-Pants"
+date: last-modified
+description: "天使柄スカパン"
+categories: [Bottoms, Summer 2014]
+---
+
+![](141-5017-0-m-01-pl.jpg){width=48%} ![](141-5017-0-s-01-pl.jpg){width=48%}
+![](141-5017-0-s-02-pl.jpg){width=48%} ![](141-5017-0-s-03-pl.jpg){width=48%}
+
+```{r}
+#| echo: false
+#| warning: false
+library(DT)
+library(tidyverse)
+item_df <- read.csv(file.path(paste0("info_", "141-5017-0", ".csv")))
+DT::datatable(item_df, options = list(pageLength = 15))
+```
+
+

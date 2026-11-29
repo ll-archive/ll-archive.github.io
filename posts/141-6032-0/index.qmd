@@ -1,0 +1,19 @@
+---
+title: "Yui Kanno Collab Item Gingham Set-Up"
+date: last-modified
+description: "菅野結以コラボＩＴＥＭ☆ギンガムセットアップ"
+categories: [Dress, Summer 2014]
+---
+
+![](141-6032-0-m-01-pl.jpg){width=48%} ![](141-6032-0-s-01-pl.jpg){width=48%}
+
+```{r}
+#| echo: false
+#| warning: false
+library(DT)
+library(tidyverse)
+item_df <- read.csv(file.path(paste0("info_", "141-6032-0", ".csv")))
+DT::datatable(item_df, options = list(pageLength = 15))
+```
+
+

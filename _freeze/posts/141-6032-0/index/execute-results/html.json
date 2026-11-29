@@ -1,0 +1,19 @@
+{
+  "hash": "936e84115c0b00c4ff1eabff9815516e",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Yui Kanno Collab Item Gingham Set-Up\"\ndate: last-modified\ndescription: \"菅野結以コラボＩＴＥＭ☆ギンガムセットアップ\"\ncategories: [Dress, Summer 2014]\n---\n\n![](141-6032-0-m-01-pl.jpg){width=48%} ![](141-6032-0-s-01-pl.jpg){width=48%}\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"datatables html-widget html-fill-item\" id=\"htmlwidget-d430faba6a698f164f1e\" style=\"width:100%;height:auto;\"></div>\n<script type=\"application/json\" data-for=\"htmlwidget-d430faba6a698f164f1e\">{\"x\":{\"filter\":\"none\",\"vertical\":false,\"data\":[[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\"],[\"id\",\"en_name\",\"jp_name\",\"category\",\"season\",\"price\",\"jp_desc\",\"jp_material\",\"jp_size\",\"jp_color\",\"jp_size_label\"],[\"141-6032-0\",\"Yui Kanno Collab Item Gingham Set-Up\",\"菅野結以コラボＩＴＥＭ☆ギンガムセットアップ\",\"Dress\",\"Summer 2014\",\"11100\",\"スタイリングの幅がぐんと広がりそうな、嬉しい3点セットが新着☆☆インナーは透かし袖、ビスチェは胸もとのチェリー刺しゅう、スカートの広がるシルエットなど、こだわりのディテールがたくさん♪それぞれ単品でも楽しめるレベルの高さは、さすが結以ちゃんとのコラボデザイン。\",\"トップス表地：綿97％ ポリウレタン3％ トップス別地：ポリエステル100％\",\"(トップス)着丈44.5/B75/袖丈29/肩幅32/裾幅34.5 (ビスチェ)総丈36/着丈19.5/Ｂ（後ろ身頃ゴム）73/裾幅42 (ジャンパースカート)総丈79/W（後ろ身頃ゴム）60/H86/スカート総丈43/スカート裾幅66\",\"ブラック(304)ブルー(350)\",\"Free\"]],\"container\":\"<table class=\\\"display\\\">\\n  <thead>\\n    <tr>\\n      <th> <\\/th>\\n      <th>detail<\\/th>\\n      <th>value<\\/th>\\n    <\\/tr>\\n  <\\/thead>\\n<\\/table>\",\"options\":{\"pageLength\":15,\"columnDefs\":[{\"orderable\":false,\"targets\":0},{\"name\":\" \",\"targets\":0},{\"name\":\"detail\",\"targets\":1},{\"name\":\"value\",\"targets\":2}],\"order\":[],\"autoWidth\":false,\"orderClasses\":false,\"lengthMenu\":[10,15,25,50,100]}},\"evals\":[],\"jsHooks\":[]}</script>\n```\n\n:::\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"../../site_libs/htmltools-fill-0.5.9/fill.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js\"></script>\n<link href=\"../../site_libs/datatables-css-0.0.0/datatables-crosstalk.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/datatables-binding-0.34.0/datatables.js\"></script>\n<script src=\"../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js\"></script>\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css\" rel=\"stylesheet\" />\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js\"></script>\n<link href=\"../../site_libs/crosstalk-1.2.2/css/crosstalk.min.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/crosstalk-1.2.2/js/crosstalk.min.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
