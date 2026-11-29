@@ -1,0 +1,19 @@
+{
+  "hash": "d53bc293c220d67c41b1e56f9a3f40fd",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Heart Bijoux Platform Loafers\"\ndate: last-modified\ndescription: \"ハートビジュープラットフォームローファー\"\ncategories: [Shoes, Spring 2024]\n---\n\n![](453-9610-0-m-01-pl.jpg){width=48%} ![](453-9610-0-m-02-pl.jpg){width=48%}\n![](453-9610-0-m-03-pl.jpg){width=48%} ![](453-9610-0-s-07-pl.jpg){width=48%}\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"datatables html-widget html-fill-item\" id=\"htmlwidget-ee4e71eb3bb3d1551a5a\" style=\"width:100%;height:auto;\"></div>\n<script type=\"application/json\" data-for=\"htmlwidget-ee4e71eb3bb3d1551a5a\">{\"x\":{\"filter\":\"none\",\"vertical\":false,\"data\":[[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\"],[\"id\",\"en_name\",\"jp_name\",\"category\",\"season\",\"price\",\"jp_desc\",\"jp_material\",\"jp_size\",\"jp_color\",\"jp_size_label\"],[\"453-9610-0\",\"Heart Bijoux Platform Loafers\",\"ハートビジュープラットフォームローファー\",\"Shoes\",\"Spring 2024\",\"10800\",\"ボリューミーなプラットフォームが美脚を叶えてくれるかわいいローファーの登場です♡ヒールがありながらもつま先と踵の高低差があまりない歩きやすい設計となっております+*またアンクルストラップにはハートビジューをアソートし、お取り外し可能なリボンブローチは2種類ご用意した豪華で様々なアレンジをお楽しみいただけるローファーとなっております。\",\"アッパ- 合成皮革　底材 合成底\",\" M, 長さ 23.5cm, 周囲 22.1cm, 幅 7.8cm,  L, 長さ 24.5cm, 周囲 22.7cm, 幅 8cm\",\"ブラック(104)/ピンク(110)/ブラックエナメル(904)\",\"M/L\"]],\"container\":\"<table class=\\\"display\\\">\\n  <thead>\\n    <tr>\\n      <th> <\\/th>\\n      <th>detail<\\/th>\\n      <th>value<\\/th>\\n    <\\/tr>\\n  <\\/thead>\\n<\\/table>\",\"options\":{\"pageLength\":15,\"columnDefs\":[{\"orderable\":false,\"targets\":0},{\"name\":\" \",\"targets\":0},{\"name\":\"detail\",\"targets\":1},{\"name\":\"value\",\"targets\":2}],\"order\":[],\"autoWidth\":false,\"orderClasses\":false,\"lengthMenu\":[10,15,25,50,100]}},\"evals\":[],\"jsHooks\":[]}</script>\n```\n\n:::\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {
+      "include-in-header": [
+        "<link href=\"../../site_libs/htmltools-fill-0.5.9/fill.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js\"></script>\n<link href=\"../../site_libs/datatables-css-0.0.0/datatables-crosstalk.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/datatables-binding-0.34.0/datatables.js\"></script>\n<script src=\"../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js\"></script>\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css\" rel=\"stylesheet\" />\n<link href=\"../../site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js\"></script>\n<link href=\"../../site_libs/crosstalk-1.2.2/css/crosstalk.min.css\" rel=\"stylesheet\" />\n<script src=\"../../site_libs/crosstalk-1.2.2/js/crosstalk.min.js\"></script>\n"
+      ]
+    },
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
