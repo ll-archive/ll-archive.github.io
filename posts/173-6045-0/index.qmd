@@ -1,0 +1,20 @@
+---
+title: "Ice Cream Pattern One-Piece"
+date: last-modified
+description: "アイスクリーム柄ワンピース"
+categories: [Dress, Spring 2017]
+---
+
+![](173-6045-0-m-01-pl.jpg){width=48%} ![](173-6045-0-s-01-pl.jpg){width=48%}
+![](173-6045-0-s-02-pl.jpg){width=48%} ![](173-6045-0-s-03-pl.jpg){width=48%}
+
+```{r}
+#| echo: false
+#| warning: false
+library(DT)
+library(tidyverse)
+item_df <- read.csv(file.path(paste0("info_", "173-6045-0", ".csv")))
+DT::datatable(item_df, options = list(pageLength = 15))
+```
+
+
