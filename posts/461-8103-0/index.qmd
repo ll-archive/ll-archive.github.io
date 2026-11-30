@@ -2,7 +2,7 @@
 title: "Many Ribbon Short Coat"
 date: last-modified
 description: "メニーリボンショートコート"
-categories: [Outer, Summer 2026]
+categories: [Outer, Fall 2026]
 ---
 
 ![](461-8103-0-m-01-pl.jpg){width=48%} ![](461-8103-0-m-02-pl.jpg){width=48%}
